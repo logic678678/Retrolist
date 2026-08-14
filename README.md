@@ -4,7 +4,7 @@
 
 # Retrolist
 
-### YouTube Music client for Android
+### UNOFFICIAL FORK WITH AUTO DOWNLOAD FEATURE
 
 <br/>
 
